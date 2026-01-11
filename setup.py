@@ -17,7 +17,7 @@ setup(
         "lmdb",
         "clip @ git+https://github.com/openai/CLIP.git",
         "mpi4py",
-        "flash-attn==0.2.8",
+        # "flash-attn==0.2.8",  # Commented out - requires CUDA compiler
         "pillow",
     ],
 )
